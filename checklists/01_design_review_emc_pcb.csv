@@ -1,0 +1,13 @@
+ID,Area,Controllo,Priorita,Stato,Note
+EMC-01,Stackup/GND,Piano di massa continuo sotto segnali veloci e clock,Alta,Da verificare,
+EMC-02,Stackup/GND,Nessun segnale critico attraversa slot o tagli nel piano GND,Alta,Da verificare,
+EMC-03,Stackup/GND,Via stitching sui cambi di layer di segnali veloci,Media,Da verificare,
+EMC-04,Power/DC-DC,Loop ad alta di/dt dei convertitori switching ridotto al minimo,Alta,Da verificare,
+EMC-05,Power/DC-DC,Nodo SW distante da connettori I/O e antenne RF,Alta,Da verificare,
+EMC-06,Power/DC-DC,Decoupling ravvicinato ai pin di alimentazione degli IC,Media,Da verificare,
+EMC-07,I/O e ESD,TVS/protezioni ESD posizionate subito dietro i connettori esterni,Alta,Da verificare,
+EMC-08,I/O e ESD,Filtraggio (ferriti/choke CM) sulle linee esterne lunghe,Media,Da verificare,
+EMC-09,Cablaggio,Schermi cavi terminati a 360 gradi senza pigtail,Alta,Da verificare,
+EMC-10,Safety/EMC,Verifica congiunta condensatori Y e clearance/creepage verso chassis,Alta,Da verificare,
+EMC-11,Piano Prove,Definizione configurazione worst-case e cavi reali di test,Alta,Da verificare,
+EMC-12,Piano Prove,Criteri prestazionali immunità (A/B/C) scritti prima del lab,Media,Da verificare,
