@@ -11,6 +11,7 @@ Mantenuto da **[Tech Compliance Italia](https://www.techcomplianceitalia.it)** �
 ## Strumenti online gratuiti collegati
 
 - **[Wizard interattivo Verifica Direttive CE e Scadenze 2027](https://www.techcomplianceitalia.it/strumenti/verifica-direttive-ce/)** — scopri in 6 domande quali direttive/regolamenti UE si applicano al tuo prodotto.
+- **[Generatore gratuito bozza Dichiarazione di Conformità UE](https://www.techcomplianceitalia.it/strumenti/generatore-dichiarazione-conformita-ue/)** — crea bozze IT/EN/bilingui con controlli di coerenza su RED, Macchine 2023/1230 e quasi-macchine.
 - **[Checklist Pre-Compliance CE & CRA (PDF 1 pagina)](https://www.techcomplianceitalia.it/risorse/checklist-precompliance-ce-cra/)** — versione pronta da stampare in ufficio tecnico.
 - **[Guide Tecniche complete](https://www.techcomplianceitalia.it/guide/)** — approfondimenti operativi su EMC, Fascicolo Tecnico, RED, CRA e Regolamento Macchine.
 
